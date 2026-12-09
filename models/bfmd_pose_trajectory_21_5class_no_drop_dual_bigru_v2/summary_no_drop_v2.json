@@ -1,0 +1,28 @@
+{
+  "model_name": "bfmd_pose_trajectory_21_5class_no_drop_dual_bigru_v2",
+  "dataset_name": "bfmd_pose_trajectory_21_5class_no_drop",
+  "drop_removed": true,
+  "num_classes": 5,
+  "class_names": [
+    "smash",
+    "drive",
+    "net_shot",
+    "lift",
+    "block"
+  ],
+  "class_to_id": {
+    "smash": 0,
+    "drive": 1,
+    "net_shot": 2,
+    "lift": 3,
+    "block": 4
+  },
+  "test_loss": 0.6453611850738525,
+  "test_accuracy": 0.7817502668089648,
+  "macro_f1": 0.7364009550138684,
+  "weighted_f1": 0.7837495026028328,
+  "best_epoch": 5,
+  "epochs_trained": 20,
+  "best_val_loss": 0.7341221570968628,
+  "best_val_accuracy": 0.8088992834091187
+}

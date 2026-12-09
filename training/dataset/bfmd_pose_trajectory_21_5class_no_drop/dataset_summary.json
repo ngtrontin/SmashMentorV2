@@ -1,0 +1,71 @@
+{
+  "dataset_name": "bfmd_pose_trajectory_21_5class_no_drop",
+  "num_classes": 5,
+  "drop_removed": true,
+  "excluded_classes": [
+    "drop"
+  ],
+  "excluded_original_class_ids": [
+    2
+  ],
+  "source_dir": "C:\\Users\\LENOVO\\Desktop\\SmashVision\\dataset\\bfmd_cnn_31",
+  "balanced_dir": "C:\\Users\\LENOVO\\Desktop\\SmashVision\\dataset\\bfmd_cnn_31_balanced_6class",
+  "shuttle_dir": "C:\\Users\\LENOVO\\Desktop\\SmashVision\\BFMD_data\\annotations\\shuttle",
+  "output_dir": "C:\\Users\\LENOVO\\Desktop\\SmashVision\\dataset\\bfmd_pose_trajectory_21_5class_no_drop",
+  "active_original_class_ids": [
+    0,
+    3,
+    4,
+    5,
+    7
+  ],
+  "original_to_new_id": {
+    "0": 0,
+    "3": 1,
+    "4": 2,
+    "5": 3,
+    "7": 4
+  },
+  "class_mapping": {
+    "smash": 0,
+    "drive": 1,
+    "net_shot": 2,
+    "lift": 3,
+    "block": 4
+  },
+  "window_size": 21,
+  "pose_shape": [
+    21,
+    51
+  ],
+  "trajectory_shape": [
+    21,
+    3
+  ],
+  "hit_index_in_window": 10,
+  "train_samples_per_class": 650,
+  "train_size": 3250,
+  "valid_size": 2135,
+  "test_size": 1874,
+  "train_class_counts": {
+    "4": 650,
+    "0": 650,
+    "3": 650,
+    "1": 650,
+    "2": 650
+  },
+  "valid_class_counts": {
+    "4": 215,
+    "3": 568,
+    "2": 827,
+    "0": 309,
+    "1": 216
+  },
+  "test_class_counts": {
+    "0": 332,
+    "4": 212,
+    "2": 639,
+    "1": 241,
+    "3": 450
+  }
+}
